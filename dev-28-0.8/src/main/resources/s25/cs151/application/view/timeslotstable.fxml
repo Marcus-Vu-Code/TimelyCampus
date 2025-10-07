@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="343.0" prefWidth="433.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="s25.cs151.application.controller.MainController">
+    <children>
+        <TableView fx:id="timeSlotsTable" layoutX="37.0" layoutY="26.0" prefHeight="291.0" prefWidth="360.0">
+            <columns>
+                <TableColumn fx:id="fromHourColumn" prefWidth="180.0" text="From Hour" />
+                <TableColumn fx:id="toHourColumn" prefWidth="180.0" text="To Hour" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

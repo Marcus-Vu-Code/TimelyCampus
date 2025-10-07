@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+
+<AnchorPane prefHeight="343.0" prefWidth="433.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="s25.cs151.application.controller.MainController">
+    <children>
+        <ChoiceBox fx:id="semChoiceBox" layoutX="72.0" layoutY="135.0" prefHeight="32.0" prefWidth="160.0" />
+        <TextField fx:id="yearTextField" layoutX="72.0" layoutY="202.0" prefHeight="32.0" prefWidth="160.0" promptText="Enter 4 Digit Year" />
+        <CheckBox fx:id="monCheckBox" layoutX="278.0" layoutY="121.0" mnemonicParsing="false" text="Monday" />
+        <CheckBox fx:id="tuesCheckBox" layoutX="278.0" layoutY="146.0" mnemonicParsing="false" text="Tuesday" />
+        <CheckBox fx:id="wedCheckBox" layoutX="278.0" layoutY="171.0" mnemonicParsing="false" text="Wednesday" />
+        <CheckBox fx:id="thursCheckBox" layoutX="278.0" layoutY="195.0" mnemonicParsing="false" text="Thursday" />
+        <CheckBox fx:id="friCheckBox" layoutX="278.0" layoutY="219.0" mnemonicParsing="false" text="Friday" />
+        <Button fx:id="saveButton" layoutX="136.0" layoutY="255.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="160.0" text="Save Office Hours" onAction="#onSaveButtonClick" />
+        <Label layoutX="72.0" layoutY="109.0" text="Semester">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Label>
+        <Label layoutX="72.0" layoutY="175.0" text="Year">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Label>
+        <Label layoutX="63.0" layoutY="50.0" text="Semester's Office Hours">
+            <font>
+                <Font name="System Bold" size="30.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>
